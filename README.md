@@ -2,7 +2,7 @@
 
 **M.Sc. Computer Engineering @ National University of Singapore** · Machine Learning · Computer Vision · Full-Stack Development
 
-I build ML pipelines, CNNs and data-driven research systems, and I've shipped full-stack web apps along the way. I'm currently looking for **new-grad Software Engineer / ML Engineer roles in Singapore**.
+I build ML pipelines, CNNs and data-driven research systems, and I've shipped full-stack web apps along the way. I'm currently looking for **new-grad Software Engineer / ML Engineer roles**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/qasimfnalawala)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:nalawalaq@gmail.com)

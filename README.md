@@ -1,66 +1,115 @@
-# Hi, I'm Qasim 👋
+<div align="center">
 
-**M.Sc. Computer Engineering @ National University of Singapore** · Machine Learning · Computer Vision · Full-Stack Development
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · qasim1507</sub></p>
+<h1>Qasim Nalawala</h1>
+<h2>AI Engineer</h2>
+<p>M.Sc. Computer Engineering @ NUS · AI engineer · Seeking new-grad SWE/ML roles in Singapore</p>
+<p><strong>● Building and sharing work in public</strong></p>
+<p><sub>Based in Singapore</sub></p>
+<p><a href="https://github.com/qasim1507">GitHub</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/75222594?u=ba7975747bc868d0a25796fc9b3b0adf776175c8&amp;v=4" width="180" alt="Qasim Nalawala GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
 
-I build ML pipelines, CNNs and data-driven research systems, and I've shipped full-stack web apps along the way. I'm currently looking for **new-grad Software Engineer / ML Engineer roles**.
+<h2>What teams can evaluate quickly</h2>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/qasimfnalawala)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:nalawalaq@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/qasimm.pdf)
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Backend or systems engineer · Jupyter Notebook · Python · C#</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>13 repositories · 0 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>94 contributions · 31 active days</p></td>
+</tr>
+</table>
 
----
+<p><sub>M.Sc. Computer Engineering @ NUS · ML &amp; full-stack engineer · Seeking new-grad SWE/ML roles in Singapore</sub></p>
 
-## 💼 Experience
+<h2>Proof at a glance</h2>
 
-**Machine Learning Research Intern** · Solar Energy Research Institute of Singapore (SERIS) · *Oct 2025 – May 2026*
-- Built automated data pipelines for solar cell characterisation in the BIPV research project
-- Built real-time Python/Pandas monitoring dashboards for solar module data, speeding up analysis cycles by about 30%
-- Connected measurement hardware output to cloud-based analysis pipelines
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>13</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>94</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>1</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
-**Full Stack Software Engineering Intern** · Samcom Electronics LLC, Dubai · *Aug – Oct 2023*
-- Redesigned the company website (WordPress + JavaScript), increasing user engagement by 30%
-- Shipped two internal portals (Employee Details and Project Details) on REST APIs, improving workflow efficiency by 40%
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=qasim1507&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F75222594%3Fu%3Dba7975747bc868d0a25796fc9b3b0adf776175c8%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=qasim1507&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F75222594%3Fu%3Dba7975747bc868d0a25796fc9b3b0adf776175c8%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Qasim Nalawala GitHub proof metrics" />
+</picture>
+</p>
 
-**Technical Lead** · Microsoft Innovators Club, VIT · *Aug 2022 – Dec 2023*
-- Built a React resume-generator tool used by 100+ students
+<h2>Selected work</h2>
 
-## 🎓 Education
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=qasim1507&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F75222594%3Fu%3Dba7975747bc868d0a25796fc9b3b0adf776175c8%26v%3D4&repos=qasim1507%2FHateSpeech%2Cqasim1507%2FImageEncryption%2Cqasim1507%2FPortfolio%2Cqasim1507%2FSolar-Prediction&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=qasim1507&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F75222594%3Fu%3Dba7975747bc868d0a25796fc9b3b0adf776175c8%26v%3D4&repos=qasim1507%2FHateSpeech%2Cqasim1507%2FImageEncryption%2Cqasim1507%2FPortfolio%2Cqasim1507%2FSolar-Prediction&v=recruiter-projects-1&mode=dark" width="100%" alt="Qasim Nalawala selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/Qasim1507/HateSpeech">HateSpeech</a></h3>
+<p>Multi-label toxic comment classification on the Jigsaw dataset: Naive Bayes vs LSTM vs BiLSTM-DNN</p>
+<p><sub>Jupyter Notebook · ⭐ 0 · 🍴 0</sub></p>
+<p><a href="https://github.com/Qasim1507/HateSpeech">Read the repository →</a></p>
+</td>
+</tr>
+</table>
 
-- **National University of Singapore**: M.Sc. Computer Engineering (2025 – present), GPA 4.17 / 5.0
-- **Vellore Institute of Technology, Chennai**: B.Tech. Computer Science and Engineering (2021 – 2025)
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/Qasim1507/ImageEncryption">ImageEncryption</a></h3><p>Streamlit app that encrypts images with a logistic chaos-map keystream and XOR cipher</p><p><sub>Python · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/Qasim1507/Portfolio">Portfolio</a></h3><p>Personal ML/SWE portfolio themed as a neural network in training</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/Qasim1507/Solar-Prediction">Solar-Prediction</a></h3><p>Deep ensemble fusing weather data and Himawari satellite imagery to forecast Singapore solar irradiance 1–3 h ahead; beats LightGBM on held-out test</p><p><sub>Jupyter Notebook · ⭐ 0</sub></p></td>
+</tr>
+</table>
 
-## 🚀 Featured Projects
+<h2>Technical toolkit</h2>
 
-| Project | What it does | Stack |
-|---------|--------------|-------|
-| [**Solar Irradiance Forecasting**](https://github.com/Qasim1507/Solar-Prediction) | Forecasts Singapore solar irradiance 1–3 h ahead by fusing weather time series with Himawari satellite imagery through a physics-gated cross-attention model | PyTorch, EfficientNet, BiLSTM |
-| [**Hate Speech Detection**](https://github.com/Qasim1507/HateSpeech) | Multi-label toxic comment classification comparing Naive Bayes, LSTM and BiLSTM-DNN models (~80% precision) | TensorFlow, scikit-learn, NLP |
-| [**Image Encryption Web App**](https://github.com/Qasim1507/ImageEncryption) | Streamlit app that encrypts and decrypts images with logistic chaos maps | Python, Streamlit, NumPy |
-| **Lung Disease Classification** | Hybrid CNN + HSV thresholding pipeline that classifies pulmonary diseases from chest X-rays | TensorFlow, OpenCV |
-| **Smoke Detection in Surgical Video** | CNN with temporal frame sequencing that detects smoke in laparoscopic video, 8% above prior baselines | Python, CNN, OpenCV |
-| **Edge-Based Adaptive Traffic System** | ML-driven adaptive signal control in SUMO that cut average wait times by 15% | Python, SUMO, RL |
-| [**Portfolio**](https://github.com/Qasim1507/Portfolio) | My personal portfolio site | React, TypeScript, Vite |
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=qasim1507&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F75222594%3Fu%3Dba7975747bc868d0a25796fc9b3b0adf776175c8%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=qasim1507&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F75222594%3Fu%3Dba7975747bc868d0a25796fc9b3b0adf776175c8%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Qasim Nalawala technology stack" />
+</picture>
+</p>
 
-## 💻 Tech Stack
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>Jupyter Notebook</strong><br /><sub>28% of public code</sub></td>
+<td width="20%" align="center"><strong>Python</strong><br /><sub>25% of public code</sub></td>
+<td width="20%" align="center"><strong>C#</strong><br /><sub>23% of public code</sub></td>
+<td width="20%" align="center"><strong>C++</strong><br /><sub>11% of public code</sub></td>
+<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>4% of public code</sub></td>
+</tr>
+</table>
 
-**Languages**
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+<h2>Consistency signal</h2>
 
-**ML & Data**
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white)
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=qasim1507&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F75222594%3Fu%3Dba7975747bc868d0a25796fc9b3b0adf776175c8%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=qasim1507&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F75222594%3Fu%3Dba7975747bc868d0a25796fc9b3b0adf776175c8%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Qasim Nalawala contribution activity" />
+</picture>
+</p>
 
-**Web**
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
+<hr />
 
-**Cloud & Tools**
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/qasim1507">GitHub</a></td>
+</tr>
+</table>
 
-## 📜 Certifications
-AWS Academy Graduate · Google Cloud Digital Leader · HackerRank Python (5★) · HackerRank Software Engineering
-
-## 📊 GitHub Stats
-
-![](https://github-readme-stats.vercel.app/api?username=Qasim1507&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Qasim1507&theme=dark&hide_border=false&layout=compact)
-
-![](https://streak-stats.demolab.com/?user=Qasim1507&theme=dark&hide_border=false)
+<p align="center"><sub>Qasim Nalawala · recruiter-ready profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>

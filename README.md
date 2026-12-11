@@ -5,8 +5,7 @@
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · qasim1507</sub></p>
 <h1>Qasim Nalawala</h1>
-<h2>AI Engineer</h2>
-<p>M.Sc. Computer Engineering @ NUS · AI engineer · Seeking new-grad SWE/ML roles in Singapore</p>
+<p>MSc Computer Engineering @ NUS | AI Engineer | LLM Apps | RAG | Agents | PyTorch Forecasting</p>
 <p><strong>● Building and sharing work in public</strong></p>
 <p><sub>Based in Singapore</sub></p>
 <p><a href="https://github.com/qasim1507">GitHub</a></p>

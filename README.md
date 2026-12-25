@@ -70,7 +70,7 @@
 <tr>
 <td width="33%" valign="top"><h3><a href="https://github.com/Qasim1507/ImageEncryption">ImageEncryption</a></h3><p>Streamlit app that encrypts images with a logistic chaos-map keystream and XOR cipher</p><p><sub>Python · ⭐ 0</sub></p></td>
 <td width="33%" valign="top"><h3><a href="https://github.com/Qasim1507/Portfolio">Portfolio</a></h3><p>Personal ML/SWE portfolio themed as a neural network in training</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/Qasim1507/Solar-Prediction">Solar-Prediction</a></h3><p>Deep ensemble fusing weather data and Himawari satellite imagery to forecast Singapore solar irradiance 1–3 h ahead; beats LightGBM on held-out test</p><p><sub>Jupyter Notebook · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/Qasim1507/Solar-Prediction">Solar-Prediction</a></h3><p>Deep ensemble fusing weather data and Himawari satellite imagery to forecast Singapore solar irradiance 1–3 h ahead; 26% lower error than smart persistence over 147 test days</p><p><sub>Jupyter Notebook · ⭐ 0</sub></p></td>
 </tr>
 </table>
 
